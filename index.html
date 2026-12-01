@@ -211,7 +211,7 @@
                         團號：HAN05261213Q
                     </span>
                     <button onclick="printHandout()" class="no-print bg-white text-teal-900 hover:bg-amber-300 font-bold text-xs px-3.5 py-1.5 rounded-full shadow transition flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
-                        <i class="fa-solid fa-print"></i> 列印手冊
+                        <i class="fa-solid fa-print"></i> 列印手冊 (12頁)
                     </button>
                 </div>
             </div>
@@ -906,20 +906,26 @@
                         <p class="text-base sm:text-lg text-slate-700 font-medium mb-1.5">感謝您參加，我們需要您的寶貴意見</p>
                         <p class="text-lg sm:text-xl font-bold text-teal-800 mb-6 tracking-wide">團體旅遊問卷 QR-CODE</p>
 
-                        <!-- 問卷 QR Code 區塊 -->
+                        <!-- 問卷 QR Code 區塊（精準編碼團號 HAN05261213Q 與領隊 李翰雄，含雙重 QR API 備援） -->
                         <div class="bg-white p-4 rounded-2xl border-2 border-slate-200 inline-block shadow-sm mb-4">
-                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https://www.travel4u.com.tw/" alt="團體旅遊問卷 QR-CODE" class="w-52 h-52 sm:w-60 sm:h-60 mx-auto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <!-- 離線或圖片載入失敗時的向量 QR Code 備用圖示 -->
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=https%3A%2F%2Frichmond.surveycake.biz%2Fs%2Fr1GAd%3Fssn2%3DHAN05261213Q%26ssn48%3D%25E6%259D%258E%25E7%25BF%25B0%25E9%259B%2584"
+                                 alt="團體旅遊問卷 QR-CODE（團號 HAN05261213Q｜領隊 李翰雄）"
+                                 class="w-52 h-52 sm:w-60 sm:h-60 mx-auto"
+                                 onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='https://quickchart.io/qr?size=240&margin=2&text=https%3A%2F%2Frichmond.surveycake.biz%2Fs%2Fr1GAd%3Fssn2%3DHAN05261213Q%26ssn48%3D%25E6%259D%258E%25E7%25BF%25B0%25E9%259B%2584';}else{this.style.display='none';this.nextElementSibling.style.display='flex';}">
+                            <!-- 離線或雙重圖片皆無法載入時的向量 QR Code 備用圖示 -->
                             <div style="display: none;" class="w-52 h-52 sm:w-60 sm:h-60 items-center justify-center bg-slate-50 text-slate-800 rounded-xl">
                                 <i class="fa-solid fa-qrcode text-[150px]"></i>
                             </div>
                         </div>
 
                         <div class="mb-6">
-                            <a href="https://www.travel4u.com.tw/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-rose-600 hover:text-rose-700 font-bold text-lg sm:text-xl underline underline-offset-4">
+                            <a href="https://richmond.surveycake.biz/s/r1GAd?ssn2=HAN05261213Q&ssn48=%E6%9D%8E%E7%BF%B0%E9%9B%84" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-rose-600 hover:text-rose-700 font-bold text-lg sm:text-xl underline underline-offset-4">
                                 &gt;&gt; 前往填寫問卷 &lt;&lt;
                             </a>
-                            <p class="text-xs sm:text-sm text-slate-400 mt-1.5 no-print">（手機直接點擊上方紅字或長按掃描條碼即可開啟）</p>
+                            <p class="text-xs sm:text-sm text-slate-500 mt-2">
+                                專屬問卷已自動帶入團號 <strong class="text-teal-800">HAN05261213Q</strong> 與領隊 <strong class="text-teal-800">李翰雄</strong>
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1 no-print">（手機直接點擊上方紅字或長按掃描條碼即可開啟）</p>
                         </div>
                     </div>
 
